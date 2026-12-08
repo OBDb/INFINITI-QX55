@@ -66,7 +66,7 @@
   ]},
 { "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "F467"}, "freq": 1,
   "signals": [
-    {"id": "QX55_ECT", "path": "Climate", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature"}
+    {"id": "QX55_ECT", "path": "Climate", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
   ]},
 { "hdr": "758", "rax": "778", "dbg": true, "cmd": {"22": "0201"}, "freq": 5,
   "signals": [
